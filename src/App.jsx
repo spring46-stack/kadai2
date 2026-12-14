@@ -154,6 +154,7 @@ function App() {
 
   return (
     <main className="app-shell">
+      <h1 className="app-title">学習記録アプリ</h1>
       <form className="record-form" onSubmit={handleSubmit}>
         <label htmlFor="study-title">
           学習内容
@@ -161,7 +162,6 @@ function App() {
             id="study-title"
             className="record-input"
             type="text"
-            required
             value={titleInput}
             onChange={(event) => setTitleInput(event.target.value)}
           />
@@ -174,7 +174,6 @@ function App() {
             type="number"
             min="0"
             step="1"
-            required
             value={timeInput}
             onChange={(event) => setTimeInput(event.target.value)}
           />

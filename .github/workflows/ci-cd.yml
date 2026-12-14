@@ -29,6 +29,9 @@ jobs:
       - name: Run lint
         run: npm run lint
 
+      - name: Run tests
+        run: npm test
+
       - name: Verify Supabase configuration for production deploy
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         shell: bash
