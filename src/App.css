@@ -1,0 +1,81 @@
+.app-shell {
+  width: min(100%, 480px);
+  margin: 0;
+  padding: 8px 20px 24px;
+  color: #111;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.record-form {
+  display: grid;
+  gap: 2px;
+}
+
+.record-form label {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 220px);
+  align-items: center;
+}
+
+.record-input {
+  width: 100%;
+  min-width: 0;
+  height: 24px;
+  padding: 1px 3px;
+}
+
+.entry-preview {
+  margin-top: 3px;
+}
+
+.entry-preview p,
+.record-row,
+.total-time {
+  margin: 0;
+}
+
+.record-list {
+  margin: 2px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.register-button {
+  margin-top: 4px;
+  padding: 1px 8px;
+  font: inherit;
+}
+
+.total-time {
+  margin-top: 2px;
+}
+
+.status-message {
+  margin: 6px 0;
+}
+
+.error-message {
+  color: #a12622;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 360px) {
+  .app-shell {
+    width: 100%;
+    padding: 8px 16px 24px;
+  }
+
+  .record-form label {
+    grid-template-columns: 88px minmax(0, 1fr);
+  }
+}
